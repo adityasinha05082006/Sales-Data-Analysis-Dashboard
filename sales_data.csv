@@ -1,0 +1,11 @@
+order_id,customer_id,product_id,product_name,category,quantity,price,total_amount,order_date,city
+1001,C001,P101,Laptop,Electronics,1,55000,55000,2024-01-15,Delhi
+1002,C002,P102,Headphones,Electronics,2,2000,4000,2024-01-16,Mumbai
+1003,C003,P103,T-Shirt,Clothing,3,800,2400,2024-02-01,Jaipur
+1004,C001,P104,Book,Books,5,300,1500,2024-02-10,Delhi
+1005,C004,P105,Shoes,Sports,1,3500,3500,2024-03-05,Pune
+1006,C005,P106,Sofa,Home & Garden,1,25000,25000,2024-03-11,Ajmer
+1007,C002,P107,Keyboard,Electronics,1,1500,1500,2024-04-12,Mumbai
+1008,C006,P108,Watch,Fashion,2,5000,10000,2024-04-18,Delhi
+1009,C003,P109,Cricket Bat,Sports,1,4500,4500,2024-05-10,Jaipur
+1010,C007,P110,Mobile,Electronics,1,30000,30000,2024-05-20,Pune
